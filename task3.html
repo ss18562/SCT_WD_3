@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <h1>Tic Tac Toe 🎯</h1>
+
+  <div class="controls">
+    <label><input type="checkbox" id="vsComputer" onchange="toggleDifficulty()"> Play vs Computer</label>
+    
+    <div class="difficulty" id="difficultyBox" style="display: none;">
+      <label for="difficulty">Difficulty:</label>
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+    </div>
+
+    <button onclick="restartGame()">🔄 Restart</button>
+  </div>
+
+  <div id="status">Player <span class="x-color">X</span>'s Turn</div>
+
+  <div id="board"></div>
+
+  <script src="script2.js"></script>
+</body>
+</html>
